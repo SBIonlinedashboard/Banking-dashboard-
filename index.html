@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Banking Dashboard Demo</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:#f4f7f9;
+  color:#17324d
+}
+.top{
+  background:#fff;
+  padding:18px 28px;
+  border-bottom:1px solid #ddd;
+  display:flex;
+  align-items:center;
+  justify-content:space-between
+}
+.logo{
+  font-size:25px;
+  font-weight:700;
+  color:#126aa8
+}
+.logo small{
+  display:block;
+  font-size:10px;
+  letter-spacing:2px;
+  color:#777
+}
+.demo{
+  background:#fff3cd;
+  color:#856404;
+  padding:7px 12px;
+  border-radius:16px;
+  font-size:12px;
+  font-weight:bold
+}
+.nav{
+  background:#087fbd;
+  color:#fff;
+  display:flex;
+  gap:8px;
+  padding:10px 18px;
+  overflow:auto
+}
+.nav span{
+  padding:12px 18px;
+  white-space:nowrap;
+  border-radius:4px
+}
+.nav span:first-child{background:#066a9d}
+
+.notice{
+  margin:18px auto;
+  max-width:1100px;
+  background:#e8f4fb;
+  border-left:5px solid #087fbd;
+  padding:13px 16px;
+  font-size:13px
+}
+.wrap{
+  max-width:1100px;
+  margin:auto;
+  padding:0 18px 30px
+}
+.breadcrumb{
+  background:#086fa9;
+  color:white;
+  padding:13px 16px;
+  border-radius:4px 4px 0 0;
+  font-size:14px
+}
+.card{
+  background:white;
+  border:1px solid #dce5eb;
+  margin-bottom:18px;
+  border-radius:0 0 5px 5px;
+  overflow:hidden
+}
+.title{
+  background:#e8f4f8;
+  padding:14px 18px;
+  font-size:17px;
+  font-weight:bold
+}
+table{
+  width:100%;
+  border-collapse:collapse
+}
+th,td{
+  text-align:left;
+  padding:14px 16px;
+  border-bottom:1px solid #edf0f2;
+  font-size:13px
+}
+th{
+  color:#555;
+  background:#fafcfd
+}
+.balance{
+  font-size:19px;
+  font-weight:bold;
+  color:#16723d
+}
+.actions{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  padding:16px
+}
+button{
+  border:0;
+  background:#087fbd;
+  color:white;
+  padding:10px 15px;
+  border-radius:4px
+}
+footer{
+  text-align:center;
+  color:#777;
+  font-size:12px;
+  padding:20px
+}
+</style>
+</head>
+
+<body>
+
+<header class="top">
+  <div class="logo">
+    BANK 
+    <small>ONLINE BANKING</small>
+  </div>
+  <div class="NO REAL BANKING</div>
+</header>
+
+<nav class="nav">
+  <span>My Accounts</span>
+  <span>Payments / Transfers</span>
+  <span>Bill Payments</span>
+  <span>Deposits</span>
+  <span>e-Statements</span>
+  <span>Services</span>
+  <span>Help</span>
+</nav>
+
+
+<main class="wrap">
+
+<div class="breadcrumb">
+Home / My Accounts / Account Summary
+</div>
+
+<section class="card">
+
+<div class="title">
+Transaction Accounts
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>Account No. / Name</th>
+<th>Branch</th>
+<th>Available Balance</th>
+<th>Transactions</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>
+XXXX XXXX 4821<br>
+<b>Account</b>
+</td>
+
+<td>Branch</td>
+
+<td class="balance">
+₹ 5,00,000.00
+</td>
+
+<td>View transactions</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+<div class="actions">
+
+<button onclick="alert('transaction is performed.')">
+View Transactions
+</button>
+
+
+Payments / Transfers
+</button>
+
+</div>
+
+</section>
+
+
+<section class="card">
+
+<div class="title">
+Recent Transactions
+</div>
+
+<table>
+
+<thead>
+<tr>
+<th>Date</th>
+<th>Description</th>
+<th>Type</th>
+<th>Amount</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>15 Aug 2026</td>
+<td> Credit</td>
+<td>Credit</td>
+<td class="balance">₹ 25,000.00</td>
+</tr>
+
+<tr>
+<td>13 Aug 2026</td>
+<td> Payment</td>
+<td>Debit</td>
+<td>₹ 4,500.00</td>
+</tr>
+
+<tr>
+<td>10 Aug 2026</td>
+<td> Credit</td>
+<td>Credit</td>
+<td class="balance">₹ 10,000.00</td>
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+</main>
+
+
+</footer>
+
+</body>
+</html>
